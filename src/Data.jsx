@@ -1,7 +1,7 @@
 const Reviews = [
   {
     id: 1,
-    name: "Pranay Gupta",
+    name: "Elon Musk",
     job: "Software Engineer",
     image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Elon_Musk_-_54820081119_%28cropped%29.jpg/960px-Elon_Musk_-_54820081119_%28cropped%29.jpg",
     text: "I have had the pleasure of working with this team on several projects, and I am consistently impressed with their technical expertise and ability to deliver quality solutions on time and within budget. They are a true partner and an asset to any project.",
@@ -22,9 +22,9 @@ const Reviews = [
   },
   {
     id: 4,
-    name: "mark zuckerberg",
+    name: "Mark Zuckerberg",
     job: "Content Strategist",
-    image: "https://upload.wikimedia.org/wikipedia/commons/6/69/Mukesh_Ambani.jpg",
+    image: "https://upload.wikimedia.org/wikipedia/commons/2/21/Mark_Zuckerberg_in_September_2025_%28cropped%29.jpg",
     text: "I have worked with many content creators over the years, but none have impressed me as much as this team. They have a knack for crafting compelling and engaging content that resonates with our audience and drives real results. I highly recommend them!",
   },
   {
